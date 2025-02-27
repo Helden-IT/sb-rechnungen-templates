@@ -1,0 +1,7 @@
+pandas
+openpyxl
+
+docxtpl
+docx2pdf
+
+nuitka  # compile to exe
