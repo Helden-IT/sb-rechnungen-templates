@@ -19,5 +19,12 @@ pip install --upgrade -r requirements.txt
 
 ### Compile 
 ```bash
-python -m nuitka --onefile --windows-console-mode=attach --msvc=latest main.py
+python -m nuitka --onefile --msvc=latest main.py  # --windows-console-mode=attach
 ```
+
+## Profiling
+```bash
+python -m cProfile -o PROFILE.prof main.py
+snakeviz .\PROFILE.prof
+```
+(install with `python -m pip install snakeviz`)

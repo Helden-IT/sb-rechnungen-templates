@@ -1,3 +1,5 @@
+TODO
+
 data/
 fertig/
 *.docx
@@ -8,6 +10,11 @@ fertig/
 *.dist/
 *.onefile-build/
 *.exe
+
+
+# vscode python line profiler
+.lprof
+*.prof
 
 ## ↓ Python .gitignore GitHub template ↓ ## 
 
