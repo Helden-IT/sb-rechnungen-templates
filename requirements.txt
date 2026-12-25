@@ -1,7 +1,7 @@
 pandas
 openpyxl
 
-docxtpl
+docform>=1.1.0
 docx2pdf
 
 nuitka  # compile to exe
